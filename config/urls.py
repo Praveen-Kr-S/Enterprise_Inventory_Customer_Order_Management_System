@@ -10,4 +10,5 @@ urlpatterns = [
     path('inventory/',include("Inventory.urls")),
     path('customers/',include("CustomerManagement.urls")),
     path('orders/',include("OrderManagement.urls")),
+    path('',include("Authentication.urls")),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
